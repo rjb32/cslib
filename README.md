@@ -2,6 +2,8 @@
 
 Some of my reading notes and bibliographies on computer science.
 
+<img width="600" height="400" alt="image" src="https://github.com/user-attachments/assets/80e004b2-b83e-4eed-ab49-8db28fb599be" />
+
 It is mostly about the subjects inside CS that are of interest to me, mainly system programming
 and systems research, theoretical computer science, computer architecture and anything that I find
 mysterious in CS or a bit arcane. Usually the least popular and out of fashion at the moment, the better.
