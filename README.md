@@ -16,4 +16,6 @@ knowledge.
 
 ## Table of contents
 
-virt/: virtualization and virtualization-related subjects at the system and machine level
+```
+virt/ virtualization and virtualization-related subjects at the system and machine level
+```
